@@ -28,6 +28,7 @@ functionality is out of scope.
 - Before committing, inspect the final diff and status. Exclude unrelated changes, generated artifacts, temporary instrumentation, agent markers, and formatter churn.
 - Use an imperative, specific commit subject and brief description and reasons for each significant change in the body. Do not amend unrelated commits or add co-author trailers unless requested.
 - Push without force, setting upstream for a new branch. When creating a PR, use `.github/pull_request_template.md` and include the plan summary and test evidence.
+- Feature: Detect structural defects in LIDAR floor scans-Plane segmentation (RANSAC) + deviation metrics-GPU‑accelerated path via CUDA/SYCL-Python API `detect_defects` + CLI wrapper- Unit & integration tests
 
 ## Repository map
 
